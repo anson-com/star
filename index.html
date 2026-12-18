@@ -7,7 +7,7 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover"
     />
-    <meta name="description" content="StarFM - 一处安静的地方，听全国的电台" />
+    <meta name="description" content="StarFM 电台 · 把世界，调到此刻。按时刻、城市与心情，收听世界各地的电台。" />
     <meta name="keywords" content="StarFM,在线电台,音乐,新闻,交通广播" />
     <meta name="author" content="StarFM" />
     <meta name="theme-color" content="#213449" />
@@ -18,10 +18,29 @@
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="StarFM" />
-    <meta property="og:description" content="一处安静的地方，听全国的电台" />
+    <meta property="og:description" content="StarFM 电台 · 把世界，调到此刻" />
     <meta property="og:image" content="./icon-512x512-v10.png" />
 
     <title>StarFM</title>
+    <!-- 主题预置：必须在 CSS 与启动遮罩之前跑，首帧就是正确主题，深色模式才不会先白一下。
+         这里只做三件事：挂 .dark、设 color-scheme、把首帧底色写对（PC 没有遮罩，靠它避免深蓝闪一下）。
+         状态栏颜色（meta theme-color）在启动阶段保持 #213449 与启动图同色，
+         退场时由下面的 hide() 交给页面底色；此后只由 src/design/theme.ts 维护。 -->
+    <script>
+      (function () {
+        var dark = false;
+        try {
+          var m = localStorage.getItem('starfm-mode') || localStorage.getItem('theme-mode');
+          var sys = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          dark = m === 'dark' || (m !== 'light' && !!sys);
+        } catch (e) {}
+        var r = document.documentElement;
+        r.classList.toggle('dark', dark);
+        r.style.colorScheme = dark ? 'dark' : 'light';
+        r.style.background = dark ? '#0B0E13' : '#F7F8FA';
+        window.__sfTheme = { dark: dark, boot: true };
+      })();
+    </script>
     <style>
       /* 首帧兜底色：iOS 没有原生启动图后，先给一帧深蓝，避免白闪 */
       html { background: #213449; }
@@ -45,8 +64,8 @@
       #boot img { display: block; width: 100%; height: 100%; -o-object-fit: cover; object-fit: cover; }
       #boot.is-out { opacity: 0; }
     </style>
-    <script type="module" crossorigin src="./assets/index-D8qXupj6.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CRDGKzMU.css">
+    <script type="module" crossorigin src="./assets/index-CNDvw7ML.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B5TodqUG.css">
   <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
   <body>
     <!-- 品牌猫头鹰遮罩（05 白眼无刻度）：全站内联图标共用这一处，
@@ -65,6 +84,14 @@
         var MIN = 1400;                 // 最短展示，低于 0.8s 会觉得"闪了一下"
         var el = document.getElementById('boot');
         var tc = document.querySelector('meta[name="theme-color"]');
+        var th = window.__sfTheme || (window.__sfTheme = { dark: false, boot: true });
+
+        // 页面底色（状态栏退场后应该变成的颜色）。深浅只认 theme.ts 同步过来的 th.dark，
+        // 不在这个脚本里另算一套 —— 之前无条件写死 #FAFAFB，深色启动就被盖成白条。
+        function pageColor() {
+          var dark = typeof th.dark === 'boolean' ? th.dark : document.documentElement.classList.contains('dark');
+          return dark ? '#0B0E13' : '#F7F8FA';
+        }
 
         // PC 端不要这层启动过渡图：桌面打开本来就快，硬塞 1.4s 品牌图只会像卡住。
         // 判据要「宽屏 + 精确指针（鼠标）」同时成立 —— 只看宽度会把手机横屏、平板误伤成 PC。
@@ -74,9 +101,9 @@
         } catch (e) {}
         if (isPC) {
           if (el && el.parentNode) el.parentNode.removeChild(el);
-          // 把首帧兜底的深蓝也一起换掉，PC 上不要出现任何一帧深色
-          document.documentElement.style.background = '#FAFAFB';
-          if (tc) tc.setAttribute('content', '#FAFAFB');
+          // 桌面没有遮罩，状态栏 / 标签栏立刻用页面底色
+          th.boot = false;
+          if (tc) tc.setAttribute('content', pageColor());
           window.__bootDone = function () {};
           return;
         }
@@ -86,12 +113,12 @@
         function hide() {
           if (done) return;
           done = true;
+          th.boot = false;
           if (el) el.classList.add('is-out');
-          // 随淡出把状态栏颜色换回 App 的浅色，用户看不到跳色
-          if (tc) tc.setAttribute('content', '#FAFAFB');
+          // 随淡出把状态栏换回页面底色（深色 #0B0E13 / 浅色 #F7F8FA），用户看不到跳色
+          if (tc) tc.setAttribute('content', pageColor());
           setTimeout(function () {
             if (el) el.style.display = 'none';
-            document.documentElement.style.background = '#FAFAFB';
           }, 320);
         }
 

@@ -1,30 +1,30 @@
 {
-  "_readme": "StarFM 播放提示文案表。改这里的文字即可，刷新页面就生效，不需要重新构建。花括号里的是占位符，会被替换成实际内容，不要删：{reason} = 具体失败原因。",
-  "_where": "源文件：D:\\iradio\\starfm-src\\src\\stores\\playback.ts 的 rotateStream() 第 379 行；本文件是它的外置配置，改了优先用本文件的。",
+  "_readme": "StarFM 播放提示文案表。改这里的文字即可，刷新页面就生效，不需要重新构建。花括号里的是占位符，会被替换成实际内容，不要删：{name} = 台名，{reason} = 具体失败原因。",
+  "_where": "内置默认在 src/stores/playback.ts 的 MSG，这里是外置配置、改了优先用本文件；两处文字保持一致，改一处请同步另一处。",
 
-  "playFail": "{reason},",
+  "playFail": "{name} 暂时播不了：{reason}。换一台试试",
 
   "reason": {
-    "httpOnly": "httpOnly",
-    "net": "网络不可达无响应或下线",
-    "gone": "地址失效或格式不支持",
-    "decode": "无法解出音频流",
+    "httpOnly": "这个台只给了 http 地址，加密页面会被浏览器拦下",
+    "net": "连不上这台电台的服务器，可能已经下线",
+    "gone": "地址失效了，多半是 404",
+    "decode": "连上了，但解不出音频",
     "decodeOther": "音频解码失败",
-    "cors": "跨域,直连代理均失败",
-    "manifest": "返回不是有效m3u8",
-    "frag": "切片加载失败",
-    "noResponse": "所有地址无响应",
-    "hang": "源站无响应或跨域,可能已停播",
-    "blocked": "再点一下播放键试试"
+    "cors": "源站不允许跨域，直连和代理都被挡住了",
+    "manifest": "返回的不是有效的 m3u8 清单",
+    "frag": "切片地址不通，加载失败",
+    "noResponse": "所有地址都没有响应",
+    "hang": "源站没响应，或被跨域拦住（可能已停播）",
+    "blocked": "浏览器拦了自动播放，再点一下播放键"
   },
 
-  "badUrl": "流格式异常",
-  "noUrl": "无可用流地址",
-  "noResponseShort": "暂无响应",
-  "pickFirst": "请先选择一个电台",
+  "badUrl": "这条流的地址格式不对",
+  "noUrl": "这条记录没有可用的流地址",
+  "noResponseShort": "暂时没有响应",
+  "pickFirst": "先从列表里选一个电台",
 
   "replay": {
-    "blocked": "再点一次回听试试",
-    "noResponse": "节目未存档请换播"
+    "blocked": "再点一次回听",
+    "noResponse": "这段节目没有存档，换一台吧"
   }
 }
