@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>StarFM 手机比例预览</title>
+<style>
+  :root { color-scheme: dark; }
+  html, body { margin: 0; height: 100%; background: #0e0f13; }
+  body {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 14px; font-family: -apple-system, "Segoe UI", "PingFang SC", sans-serif;
+  }
+  #bar { display: flex; gap: 8px; align-items: center; font-size: 12px; color: #9aa0ad; }
+  #bar button {
+    padding: 6px 12px; border-radius: 999px; border: 1px solid #2a2e38;
+    background: #171a21; color: #c8ccd6; cursor: pointer; font: inherit;
+  }
+  #bar button.on { background: #fff; color: #111; border-color: #fff; font-weight: 650; }
+  #frameWrap {
+    border-radius: 22px; overflow: hidden; background: #000;
+    box-shadow: 0 18px 60px rgba(0,0,0,.6);
+  }
+  iframe { display: block; border: 0; background: #000; }
+</style>
+</head>
+<body>
+  <div id="bar">
+    <span>视口</span>
+    <button data-w="360" data-h="780">360×780</button>
+    <button data-w="375" data-h="812">375×812</button>
+    <button data-w="390" data-h="844">390×844</button>
+    <button data-w="414" data-h="896">414×896</button>
+    <button data-w="430" data-h="932">430×932</button>
+  </div>
+  <div id="frameWrap"><iframe id="f"></iframe></div>
+<script>
+  const q = new URLSearchParams(location.search)
+  const W = +(q.get('w') || 414)
+  const H = +(q.get('h') || 896)
+  const rest = new URLSearchParams(q)
+  rest.delete('w'); rest.delete('h')
+  const tail = rest.toString()
+  const f = document.getElementById('f')
+  f.width = W; f.height = H
+  f.src = './index.html' + (tail ? '?' + tail : '')
+
+  document.querySelectorAll('#bar button').forEach((b) => {
+    if (+b.dataset.w === W && +b.dataset.h === H) b.classList.add('on')
+    b.addEventListener('click', () => {
+      const n = new URLSearchParams(q)
+      n.set('w', b.dataset.w); n.set('h', b.dataset.h)
+      location.search = n.toString()
+    })
+  })
+</script>
+</body>
+</html>
