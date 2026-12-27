@@ -30,20 +30,25 @@
     <script>
       (function () {
         var dark = false;
+        var classic = false;
         try {
           var m = localStorage.getItem('starfm-mode') || localStorage.getItem('theme-mode');
           var sys = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-          dark = m === 'dark' || (m !== 'light' && !!sys);
+          classic = m === 'black' || m === 'white';
+          dark = m === 'dark' || m === 'black' || (m !== 'light' && m !== 'white' && !!sys);
         } catch (e) {}
         var r = document.documentElement;
         r.classList.toggle('dark', dark);
+        r.classList.toggle('mode-classic', classic);
+        r.classList.toggle('mode-black', classic && dark);
+        r.classList.toggle('mode-white', classic && !dark);
         r.style.colorScheme = dark ? 'dark' : 'light';
-        // 首帧兜底取当前主题的渐变底顶部色，避免切主题后启动闪旧底色
+        // 首帧兜底：黑/白两态直接取母版纯色，12 色三态取渐变底顶部色
         var accent = 'aurora';
         try { accent = localStorage.getItem('starfm-accent') || 'aurora'; } catch (e) {}
-        r.style.background = dark ? '#101428' : '#1A2559';
+        r.style.background = classic ? (dark ? '#0B0E13' : '#F7F8FA') : (dark ? '#101428' : '#1A2559');
         window.__sfAccent = accent;
-        window.__sfTheme = { dark: dark, boot: true };
+        window.__sfTheme = { dark: dark, classic: classic, boot: true };
       })();
     </script>
     <style>
@@ -69,8 +74,8 @@
       #boot img { display: block; width: 100%; height: 100%; -o-object-fit: cover; object-fit: cover; }
       #boot.is-out { opacity: 0; }
     </style>
-    <script type="module" crossorigin src="./assets/index-CDzlIKoG.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D_S-YSj2.css">
+    <script type="module" crossorigin src="./assets/index-BXyaKHHK.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-71nmDoC5.css">
   <link rel="manifest" href="./manifest.webmanifest"></head>
   <body>
     <!-- 品牌猫头鹰遮罩（05 白眼无刻度）：全站内联图标共用这一处，
@@ -94,6 +99,7 @@
         // 页面底色（状态栏退场后应该变成的颜色）。深浅只认 theme.ts 同步过来的 th.dark，
         // 不在这个脚本里另算一套 —— 之前无条件写死 #FAFAFB，深色启动就被盖成白条。
         function pageColor() {
+          if (th.classic) return th.dark ? '#0B0E13' : '#F7F8FA';
           var cs = getComputedStyle(document.documentElement);
           return cs.getPropertyValue('--aura-1').trim() || (th.dark ? '#495183' : '#4A5CE0');
         }
