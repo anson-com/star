@@ -1,0 +1,1758 @@
+{
+    "updated":  "2026-12-26",
+    "note":  "radio-browser 标签抓取 + 逐条测活得到的新候选，尚未入库",
+    "groups":  [
+                   {
+                       "key":  "1-颂钵·音疗法器",
+                       "title":  "1-颂钵·音疗法器",
+                       "items":  [
+                                     {
+                                         "name":  "Christmas FM Non-stop!",
+                                         "url":  "https://xmas-node1.zip.wf/live.aac",
+                                         "src":  "Finland · AAC 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "GVFM 100% Chorales",
+                                         "url":  "https://100chorales.ice.infomaniak.ch/100chorales-128.aac",
+                                         "src":  "Switzerland · AAC+ 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Bellos Recuerdos",
+                                         "url":  "https://radio.radiomx.com.mx/listen/bellos_recuerdos/radio.aac",
+                                         "src":  "Mexico · AAC 96k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "105.1 Millenium Bella MÃºsica (GDL) - 105.1 FM - XHMBM-FM - Promomedios - Guadalajara, Jalisco",
+                                         "url":  "https://stream.promomedios.com:8006/stream",
+                                         "src":  "Mexico · AAC+ 64k",
+                                         "dur":  ""
+                                     }
+                                 ]
+                   },
+                   {
+                       "key":  "2-唱诵·咒音",
+                       "title":  "2-唱诵·咒音",
+                       "items":  [
+                                     {
+                                         "name":  "Bloom Radio",
+                                         "url":  "https://bloomradio.nl/ruudradio/stream",
+                                         "src":  "Spain · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Indo Deep House Radio: Devotional trance",
+                                         "url":  "https://radio.indodeephouse.com/listen/devotional.mp3",
+                                         "src":  "The United States Of America · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Positively Relaxing Workout -om",
+                                         "url":  "https://streaming.positivity.radio/pr/workoutrelax/icecast.audio",
+                                         "src":  "The United Arab Emirates · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Positively Piano -om",
+                                         "url":  "https://streaming.positivity.radio/pr/piano/icecast.audio",
+                                         "src":  "The United Arab Emirates · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Exclusive Radio â Black Sabbath",
+                                         "url":  "https://streaming.exclusive.radio/er/blacksabbath/icecast.audio",
+                                         "src":  "The United Arab Emirates · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Positively Peaceful 432Hz -om",
+                                         "url":  "https://streaming.positivity.radio/pr/posipeaceful/icecast.audio",
+                                         "src":  "The United Arab Emirates · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Symphoniya Wave â Symphoniya.com",
+                                         "url":  "https://symphoniyawave.ice.infomaniak.ch/symphoniyawave-128.aac",
+                                         "src":  "Switzerland · AAC 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Britcom 4",
+                                         "url":  "https://cast2.asurahosting.com/proxy/britcom4/stream.mp3",
+                                         "src":  "The United Kingdom Of Great Britain And Northern Ireland · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Positively Relaxation -om",
+                                         "url":  "https://streaming.positivity.radio/pr/relaxation/icecast.audio",
+                                         "src":  "The United Arab Emirates · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Positively Calm Kids -om",
+                                         "url":  "https://streaming.positivity.radio/pr/calmkids/icecast.audio",
+                                         "src":  "The United Arab Emirates · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Positively Sleep Classical -om",
+                                         "url":  "https://streaming.positivity.radio/pr/sleepclassical/icecast.audio",
+                                         "src":  "The United Arab Emirates · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Cafe Roma Lounge | Music Jazz, Ambient, Lounge and Chillout 24/7 From Rome",
+                                         "url":  "https://cafe-roma-lounge.stream.laut.fm/cafe-roma-lounge",
+                                         "src":  "Italy · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "BritCom 3 - Pumpkin FM",
+                                         "url":  "https://cast2.asurahosting.com/proxy/britcom3/stream",
+                                         "src":  "The United Kingdom Of Great Britain And Northern Ireland · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Positively Sleep Baby -om",
+                                         "url":  "https://streaming.positivity.radio/pr/sleepbaby/icecast.audio",
+                                         "src":  "The United Arab Emirates · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  " RETRO 90.5 HD (Xico) - Online - www.axmultimedios.com - Grupo AX Multimedios - Xico, Veracruz",
+                                         "url":  "https://streaming01.radiosenlinea.com.ar/9440/stream",
+                                         "src":  "Mexico · AAC+ 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Positively Calm -om",
+                                         "url":  "https://streaming.positivity.radio/pr/calm/icecast.audio",
+                                         "src":  "The United Arab Emirates · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "CafÃ© RomÃ¡ntico RADIO (Monterrey) - Online - www.caferomanticoradio.com - Grupo Digital Radioland - Monterrey, Nuevo LeÃ³n",
+                                         "url":  "https://panel.retrolandigital.com/radio/8110/listen",
+                                         "src":  "Mexico · AAC 96k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "+Cumbias Inmortales Radio (MTY) - Online - www.cumbiasinmortales.com - Grupo Digital Retroland - Monterrey, Nuevo LeÃ³n",
+                                         "url":  "https://panel.retrolandigital.com/listen/cumbias_inmortales_radio/listen",
+                                         "src":  "Mexico · AAC 96k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "+Estrellas de los 80\u0027s Radio (MTY) - Online - www.estrellasdelos80s.com - Grupo Digital Retroland - Monterrey, Nuevo LeÃ³n",
+                                         "url":  "https://panel.retrolandigital.com/listen/estrellas_de_los_80s/listen",
+                                         "src":  "Mexico · AAC 96k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  " CONVOY (CDMX) - Online - www.convoynetwork.com - Convoy Network - Ciudad de MÃ©xico",
+                                         "url":  "https://live.convoynetwork.com/stream",
+                                         "src":  "Mexico · AAC 64k",
+                                         "dur":  ""
+                                     }
+                                 ]
+                   },
+                   {
+                       "key":  "3-禅·冥想·疗愈",
+                       "title":  "3-禅·冥想·疗愈",
+                       "items":  [
+                                     {
+                                         "name":  "Easy Radio FLAC",
+                                         "url":  "https://c30.radioboss.fm:8758/autodj",
+                                         "src":  "Bulgaria · OGG 1536k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Magic City Radio WATA-DB",
+                                         "url":  "https://cast6.my-control-panel.com/proxy/magiccityradio/stream",
+                                         "src":  "The United States Of America · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Nightride FM - Spacesynth",
+                                         "url":  "https://stream.nightride.fm/spacesynth.mp3",
+                                         "src":  "Germany · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Z 92 (Miami) - 92.3 FM - WCMQ-FM - Spanish Broadcasting System - Miami, Florida",
+                                         "url":  "https://liveaudio.lamusica.com/MIA_WCMQ_icy",
+                                         "src":  "The United States Of America · AAC 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "RadioAgonshu",
+                                         "url":  "https://stream10.vestaradio.com/RadioAgonshu",
+                                         "src":  "Coted Ivoire · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Stereo Beso 94.5 FM",
+                                         "url":  "https://a9.asurahosting.com:7140/radio.mp3",
+                                         "src":  "Nicaragua · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Auralis Radio",
+                                         "url":  "https://auralis-radio.com/radio.mp3",
+                                         "src":  "Sweden · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Chillhouse Live",
+                                         "url":  "https://stream.chillhouse-live.com/live",
+                                         "src":  "Germany · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "RadioPiratenMix.nl",
+                                         "url":  "https://hostingbudgeteverestcast.nl:1990/stream",
+                                         "src":  "The Netherlands · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Ianos Radio",
+                                         "url":  "https://radio.streamings.gr/proxy/feelmusic2021?mp=/stream",
+                                         "src":  "Greece · MP3 256k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Fantasy Radio - Italo Disco",
+                                         "url":  "https://italo.live-streams.nl/fantasy",
+                                         "src":  "The Netherlands · MP3 256k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "NordTV24 Radio",
+                                         "url":  "https://radio.nordtv24.eu/listen/nordtv24_radio/radio.mp3",
+                                         "src":  "Germany · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Naturmacher Radio",
+                                         "url":  "https://workloom.de/radio/live.mp3",
+                                         "src":  "Germany · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Sinnfunk",
+                                         "url":  "https://radio.sinnfunk.live/listen/sinnfunk/radio.mp3",
+                                         "src":  "Austria · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "ETX.FM - Electronic Listening Music by Exposure Therapy",
+                                         "url":  "https://etx.fm/stream",
+                                         "src":  "The United States Of America · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Drifter Chill",
+                                         "url":  "https://radio.driftersounds.com/listen/drifter_chill/radio.mp3",
+                                         "src":  "The United States Of America · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Music Radio Chillout",
+                                         "url":  "https://radio.musicradio.ai/listen/music_radio_chillout/radio.mp3",
+                                         "src":  "Switzerland · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "  VOX: Radio Hits",
+                                         "url":  "https://streamingcwsradio30.com/8292/vox",
+                                         "src":  "Mexico · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "NovaIA Radio",
+                                         "url":  "https://novaiaradio.com/listen/novaiaradio/radio.mp3",
+                                         "src":  "Mexico · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "CRI.MA RADIO 24/7",
+                                         "url":  "https://radio.crimamusic.com/stream",
+                                         "src":  "Romania · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "COD3 R4D1O - Code Radio",
+                                         "url":  "https://a10.asurahosting.com/listen/code_radio_/radio.mp3",
+                                         "src":  "Spain · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "100% ACID JAZZ",
+                                         "url":  "https://mpc1.mediacp.eu:8356/stream",
+                                         "src":  "Canada · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "#1 Splash Coffee",
+                                         "url":  "https://ais-sa2.cdnstream1.com/2345_128.mp3",
+                                         "src":  "Spain · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Longwave Sleep - generative ambient radio",
+                                         "url":  "https://radio.errata.page/sleep.mp3",
+                                         "src":  "The United States Of America · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Onda De Libertad Radio | Contenido de liberaciÃ³n",
+                                         "url":  "https://radios.blumhost.es:8220/stream",
+                                         "src":  "Peru · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  " La Top 102.9 FM - San Pedro Sula, Honduras",
+                                         "url":  "https://us9.maindigitalstream.com/ssl/latop102",
+                                         "src":  "Honduras · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  " #1 RdMix Love Songs",
+                                         "url":  "https://maggie.torontocast.com:2020/stream/rdmixlovesongs",
+                                         "src":  "Canada · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "+Exclusively Shakira",
+                                         "url":  "https://streaming.exclusive.radio/er-app/shakira/icecast.audio",
+                                         "src":  "Mexico · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "90.1 La Ranchera de Monterrey (MTY) - 90.1 FM - XHCHL-FM - NÃºcleo Radio Monterrey - Monterrey, Nuevo LeÃ³n",
+                                         "url":  "https://streamingcwsradio30.com/8236/stream",
+                                         "src":  "Mexico · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Best Net Radio - Spa",
+                                         "url":  "https://bigrradio.cdnstream1.com/5167_128",
+                                         "src":  "The United States Of America · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Z Rock \u0026 Pop",
+                                         "url":  "https://radioz.egostreaming.pe/radio/3e4f6a1b2c3d4e567890abcd/",
+                                         "src":  "Peru · AAC 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Radio Himbing",
+                                         "url":  "https://live.tambayan.app/himbing.mp3",
+                                         "src":  "Canada · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "- 1 A - Relax von 1A Radio",
+                                         "url":  "https://1a-relax.radionetz.de/1a-relax.mp3",
+                                         "src":  "Germany · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Longwave - generative ambient radio",
+                                         "url":  "https://radio.errata.page/stream.mp3",
+                                         "src":  "The United States Of America · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Christmas Lounge | Stupid Potato",
+                                         "url":  "https://stupidpotato.com/christmas-lounge/live",
+                                         "src":  "The United States Of America · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "ÐÐ£Ð¡Ð¬-Ð ÐµÐ»Ð°ÐºÑ",
+                                         "url":  "https://stream4.radiogoose.ru/listen/relax/play",
+                                         "src":  "The Russian Federation · AAC 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Ambiland",
+                                         "url":  "https://radio.ambiland.space/live.mp3?src=radio-browser",
+                                         "src":  "Slovenia · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "SchÃ¼tzenfest im Radio",
+                                         "url":  "https://laut.fm/schuetzenfestimradio",
+                                         "src":  "Germany · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  " MEGA 96.3 (Los Ãngeles) - 96.3 FM - KXOL-FM - Spanish Broadcasting System - Los Ãngeles, California, EUA",
+                                         "url":  "https://liveaudio.lamusica.com/LA_KXOL_icy",
+                                         "src":  "Mexico · AAC 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Matthew Seibel Skylord",
+                                         "url":  "https://c7.radioboss.fm:8471/stream",
+                                         "src":  "The United States Of America · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Hirschmilch Radio",
+                                         "url":  "https://hirschmilch.de:7001/chillout.mp3",
+                                         "src":  "Germany · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Melodies Web Radio",
+                                         "url":  "https://i.streams.ovh/sc/melodies/stream",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "La Zeta (Hermosillo) - 93.9 FM - XHMV-FM - Uniradio - Hermosillo, Sonora",
+                                         "url":  "https://streamingcwsradio30.com:7027/stream?type=http\u0026nocache=1",
+                                         "src":  "Mexico · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "24Dubstep.pl || CalmFlow",
+                                         "url":  "https://stream.24dubstep.pl/listen/chillstep/mp3_normal",
+                                         "src":  "Poland · AAC 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "RÃ¡dio Autoestima JD33 ",
+                                         "url":  "https://stm20.xcast.com.br:8858/stream",
+                                         "src":  "Brazil · AAC+ 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Beacon FM",
+                                         "url":  "https://cast5.asurahosting.com/proxy/sunesis/stream",
+                                         "src":  "Japan · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Eres Radio 98.5 FM",
+                                         "url":  "https://sp5.servidorrprivado.com/8789/stream",
+                                         "src":  "Bolivia · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  " FIESTA MEXICANA 94.5 (Delicias) - 94.5 FM - XHCDS-FM - Promosat Chihuahua - Delicias, Chihuahua",
+                                         "url":  "https://strcdn.klm99.com/8132/stream",
+                                         "src":  "Mexico · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Classic FM Calm",
+                                         "url":  "https://media-ice.musicradio.com/ClassicFMCalmMP3",
+                                         "src":  "The United Kingdom Of Great Britain And Northern Ireland · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Radio Ritmo 97.3 FM",
+                                         "url":  "https://azura1.bitstreaming.net/listen/radio_ritmo/radio.aac",
+                                         "src":  "Bolivia · AAC 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Ambiland Spatial",
+                                         "url":  "https://radio.ambiland.space/spatial.mp3?src=radio-browser",
+                                         "src":  "Slovenia · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Radio Estrella 93.1 FM",
+                                         "url":  "https://cesarradio.realserver.es/listen/lne_93.1/radio.mp3",
+                                         "src":  "Bolivia · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "RADIO DIMENSIONE RELAX",
+                                         "url":  "https://az1.mediacp.eu/listen/radiodimensionerelax/radio.mp3",
+                                         "src":  "Italy · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Rumba 104.9 Anzoategui FM",
+                                         "url":  "https://cast10.plugstreaming.com:2020/stream/r1049/;",
+                                         "src":  "Bolivarian Republic Of Venezuela · AAC+ 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  " RADIO AGUERRIDO 96.9 (Ãlvaro ObregÃ³n) - 96.9 FM - XHSCCU-FM - Radio Aguerrida, A.C. - Ãlvaro ObregÃ³n, MichoacÃ¡n",
+                                         "url":  "https://sseg.us/proxy/guadalu1?mp=/stream",
+                                         "src":  "Mexico · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "EasyRadio.Bg (FLAC)",
+                                         "url":  "https://c30.radioboss.fm:8758/live",
+                                         "src":  "Bulgaria · OGG 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Old Time Radio for Sleep - Gentle Classic Radio Shows 24/7 (Stupid Potato)",
+                                         "url":  "https://stupidpotato.com/old-time-radio-for-sleep/live",
+                                         "src":  "The United States Of America · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "DhamSak Radio",
+                                         "url":  "https://radio-station.widhura.lk/listen/dhamsak-radio/radio.mp3",
+                                         "src":  "Sri Lanka · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "DFM - Chill",
+                                         "url":  "https://dfm-dfmchill.hostingradio.ru/dfmchill96.aacp",
+                                         "src":  "The Russian Federation · AAC+ 96k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Andreasâ Nacht â HÃ¶rbÃ¼cher zum Einschlafen",
+                                         "url":  "https://andreasnacht.de/radio/stream",
+                                         "src":  "Germany · MP3 96k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  " ALTERNATIVA 98 98.1 (Aguascalientes) - 98.1 FM - XHNM-FM - Radio y TelevisiÃ³n de Aguascalientes - Aguascalientes, Aguascalientes",
+                                         "url":  "https://streamingcwsradio30.com/8016/stream/1/;",
+                                         "src":  "Mexico · AAC+ 96k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Magic FM Relax",
+                                         "url":  "https://live.kissfm.ro/magic.lite",
+                                         "src":  "Romania · AAC 80k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "RÃ¡dio Adorai Alto Vale",
+                                         "url":  "https://hts02.brascast.com:8682/stream",
+                                         "src":  "Brazil · AAC 64k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Rumba 98.1 FM",
+                                         "url":  "https://cast20.plugstreaming.com:2020/stream/r981/;",
+                                         "src":  "Bolivarian Republic Of Venezuela · AAC+ 64k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "97.9 Formula MelÃ³dica (GDL) - 97.9 FM - XETIA-FM - Grupo UnidifusiÃ³n - Guadalajara, Jalisco",
+                                         "url":  "https://s2.yesstreaming.net:9085/stream",
+                                         "src":  "Mexico · MP3 64k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Urbano 106 - 105.9 FM - San JosÃ©, Costa Rica",
+                                         "url":  "https://usa18.fastcast4u.com/proxy/rmoohhrw?mp=/1",
+                                         "src":  "Costa Rica · AAC+ 64k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "101.ru Ð¡Ð¾Ð½Ð½Ð°Ñ",
+                                         "url":  "https://pub0201.101.ru:8443/stream/pro/aac/64/391",
+                                         "src":  "The Russian Federation · AAC+ 64k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  " LUPE 560 (Manzanillo) - 560 AM - XEMZA-AM - Grupo RadiofÃ³nico ZER - Manzanillo, Colima",
+                                         "url":  "https://live.zuperdns.net/1895/stream/",
+                                         "src":  "Mexico · MP3 64k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Strange Radio - Pumpkin FM",
+                                         "url":  "https://cast2.asurahosting.com/proxy/strangeradio/stream",
+                                         "src":  "The United Kingdom Of Great Britain And Northern Ireland · MP3 64k",
+                                         "dur":  ""
+                                     }
+                                 ]
+                   },
+                   {
+                       "key":  "4-自然声",
+                       "title":  "4-自然声",
+                       "items":  [
+                                     {
+                                         "name":  "Opa",
+                                         "url":  "https://eu3.fastcast4u.com/proxy/opar?mp=/1",
+                                         "src":  "Greece · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Smile.top",
+                                         "url":  "https://webinternetradio.eu:48160/",
+                                         "src":  "Greece · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Like FM",
+                                         "url":  "https://stream.likefm.hu/live",
+                                         "src":  "Hungary · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "ÎÎµÏÎµÎ½Î¯ÎºÎ· 89.5",
+                                         "url":  "https://everest.streams.ovh:1290/stream",
+                                         "src":  "Greece · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Hit 93.5",
+                                         "url":  "https://radio.escape-media.gr:8008/stream",
+                                         "src":  "Greece · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Xilia Diamantia",
+                                         "url":  "https://i8.streams.ovh/ic/xiliadiamantia/stream",
+                                         "src":  "Greece · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "NexRadio",
+                                         "url":  "https://nexradio.nl/ruud-dj/stream",
+                                         "src":  "Spain · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Î¡Î¬Î´Î¹Î¿ ÎÎ±ÏÎ¿ÏÏÎ± Î ÏÎ¿Î»ÎµÎ¼Î±ÎÎ´Î±",
+                                         "url":  "https://sp2.streams.ovh/8044/stream",
+                                         "src":  "Greece · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Î¡Ï\u0085Î¸Î¼ÏÏ Web ÎÏÎ³Î¿Î»Î¯Î´Î±Ï",
+                                         "url":  "https://24streams.gr:8088/stream",
+                                         "src":  "Greece · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Lachende Piraat",
+                                         "url":  "https://a1.asurahosting.com/listen/lachende_piraat/radio.mp3",
+                                         "src":  "The Netherlands · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Orange 88.3",
+                                         "url":  "https://netradio.live24.gr/orange883kavala",
+                                         "src":  "Greece · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "AI Slop Radio",
+                                         "url":  "https://radio.node-io.dev/live.mp3",
+                                         "src":  "Germany · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Î ÎµÎ¹ÏÎ±Î¹Î¬Ï Top  FM",
+                                         "url":  "https://stream.peiraiasfm.com/stream",
+                                         "src":  "Greece · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Meli 106.6",
+                                         "url":  "https://i3.streams.ovh:12064/live",
+                                         "src":  "Greece · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Siera 105.3",
+                                         "url":  "https://radio.sierafm.gr:55469/Sierafm",
+                                         "src":  "Greece · MP3 256k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Aktina 104.7 Î¤Î·Ï ÎÎ±ÏÎ´Î¹Î¬Ï ÏÎ¿Ï\u0085 ÎÎ±ÏÎºÎ¬",
+                                         "url":  "https://sc2.streamwithq.com:2000/stream/Tiskardiassoulaika/stream",
+                                         "src":  "Greece · MP3 256k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Angel Chios",
+                                         "url":  "https://webinternetradio.eu:59123/",
+                                         "src":  "Greece · MP3 256k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Status Web Radio",
+                                         "url":  "https://azura.streams.ovh/listen/statuswebradio/public",
+                                         "src":  "Greece · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Zoo 90.8",
+                                         "url":  "https://netradio.live24.gr/zoo908thess",
+                                         "src":  "Greece · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "MixStream Radio - Nederlandstalig",
+                                         "url":  "https://radio.mixstream.nl/nl.mp3",
+                                         "src":  "The Netherlands · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Noise Radio",
+                                         "url":  "https://a2.asurahosting.com:7890/radio.mp3?refresh=1769858154192",
+                                         "src":  "The Netherlands · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "My Radio GR",
+                                         "url":  "https://visual.shoutca.st:8616/stream",
+                                         "src":  "Greece · AAC 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Fracktron Radio Ch2 â Experimental Full Tracks",
+                                         "url":  "https://fracktron.com/radio/ch2/stream.mp3",
+                                         "src":  "The United States Of America · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "NRG 91",
+                                         "url":  "https://sh.onweb.gr/9100/stream/;",
+                                         "src":  "Greece · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Ð¡ÐÐÐÐ Ð¡ÐÐÐ¯ Ð¡Ð¢ÐÐÐ¦ÐÐ¯ 2.0",
+                                         "url":  "https://sibstation2.ru/listen/%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_2.0/radio.mp3",
+                                         "src":  "The Russian Federation · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Radio Ena XTRA",
+                                         "url":  "https://c3.radioboss.fm:8044/stream",
+                                         "src":  "Australia · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Fracktron Radio â DMCA-Safe Live Stream Music",
+                                         "url":  "https://fracktron.com/radio/stream.mp3",
+                                         "src":  "The United States Of America · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "SMR247Jams",
+                                         "url":  "https://servidor39.brlogic.com:7148/live",
+                                         "src":  "The United States Of America · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "FM4 | ORF | HQ",
+                                         "url":  "https://orf-live.ors-shoutcast.at/fm4-q2a",
+                                         "src":  "Austria · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "ÎÎ¬Î¼ÏÎ· 96.7",
+                                         "url":  "https://sp.evostream.gr/8012/stream",
+                                         "src":  "Greece · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "ÎÏÎ¿Ï 94.2",
+                                         "url":  "https://solid24.streamupsolutions.com/proxy/ixxgtaqw?mp=/stream",
+                                         "src":  "Greece · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Holiday 95.7",
+                                         "url":  "https://eco.onestreaming.com/proxy/holiday949/stream",
+                                         "src":  "Greece · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Ioannina DeeJay 89.6",
+                                         "url":  "https://sp3.streams.ovh/8089/stream",
+                                         "src":  "Greece · MP3 160k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Î¦Î¬ÏÎ¿Ï 104",
+                                         "url":  "https://s41.myradiostream.com/:28554/listen.mp3?nocache=1669310210",
+                                         "src":  "Greece · MP3 160k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Lakka Souli",
+                                         "url":  "https://eco.onestreaming.com/proxy/lakkasouli/stream",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Klik 93",
+                                         "url":  "https://tls-chrome.live24.gr/4178?http://37.157.242.104:6456/",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Radio Gyansthali 89.6 FM",
+                                         "url":  "https://streamasiacdn.atc-labs.com/gyansthali.aac",
+                                         "src":  "India · AAC 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Cosmos 96.5",
+                                         "url":  "https://sp3.streams.ovh/8064/stream",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Energy 94.2",
+                                         "url":  "https://netradio.live24.gr/energy942art",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Hit Ellinikos",
+                                         "url":  "https://solid9.streamupsolutions.com/proxy/zvbgdllc?mp=/stream",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "+Exclusively Bad Bunny",
+                                         "url":  "https://streaming.exclusive.radio/er-app/badbunny/icecast.audio",
+                                         "src":  "Mexico · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Oasis FM GR",
+                                         "url":  "https://sp3.streams.ovh/8114/stream",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Î¡Ï\u0085Î¸Î¼ÏÏ 98.8",
+                                         "url":  "https://sp1.32bit.gr/8010/stream",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Minore 96.8",
+                                         "url":  "https://i4.streams.ovh:2200/ssl/minore?mp=/stream",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Nissos",
+                                         "url":  "https://streamer.out.gr:8044/stream?type=http\u0026nocache=25",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Star Corfu 88.8",
+                                         "url":  "https://sh.onweb.gr/8800/stream/",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Energy 88.9",
+                                         "url":  "https://casty.youmix.gr/listen/energyradio889/energy",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Pasatempo Radio",
+                                         "url":  "https://sh.onweb.gr:7133/stream?ver=946163",
+                                         "src":  "Germany · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Anemos 95.6",
+                                         "url":  "https://solid48.streamupsolutions.com/proxy/vqdawvmf/stream;",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "NEU RADIO",
+                                         "url":  "https://nr9.newradio.it/proxy/ebaruffa?mp=/stream",
+                                         "src":  "Italy · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Barix Radio",
+                                         "url":  "https://barix-ice.streamguys1.com/barix_hi",
+                                         "src":  "Switzerland · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Î¤ÏÎ±Î½Î¶Î¯ÏÏÎ¿Ï 100.3",
+                                         "url":  "https://metromedia.live24.gr/tranzistor1003thess",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Î¡Ï\u0085Î¸Î¼ÏÏ ÎÏÎ±ÎÎ±Ï 94.9",
+                                         "url":  "https://netradio.live24.gr/rythmospatras949",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "ÎÏÏÎµÏ 97.4",
+                                         "url":  "https://tls-chrome.live24.gr/3468?http://sc2.streamwithq.com:8034/;stream.mp3",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Energy Bern (NRJ)",
+                                         "url":  "https://energybern.ice.infomaniak.ch/energybern-high.mp3",
+                                         "src":  "Switzerland · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "NRG 98.5",
+                                         "url":  "https://eco.onestreaming.com/proxy/nrg985ice/stream",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "ÎÎ·ÏÏÎ¼ÎµÏÎ¿ 88.3",
+                                         "url":  "https://cast.magicstreams.gr/ic/raxfm/stream",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Talos 88.6",
+                                         "url":  "https://tls-chrome.live24.gr/1206?http://eco.onestreaming.com:8840/stream",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Sfera 98.7",
+                                         "url":  "https://i5.streams.ovh:2200/ssl/web100?mp=/stream\u00261603386012927",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "ÎÎµÎ»ÏÎ´Î¯Î± 102.4",
+                                         "url":  "https://radio.streamings.gr/proxy/melodia1024?mp=/stream",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Î³ÎºÏÎ¯ÎºÏ",
+                                         "url":  "https://solid9.streamupsolutions.com/proxy/vlerkait/stream",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Kea",
+                                         "url":  "https://cast5.magicstreams.gr/sc/radiokeabasic/stream",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "E7th FM",
+                                         "url":  "https://radio-station.widhura.lk/listen/e7th-fm/radio.mp3",
+                                         "src":  "Sri Lanka · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Miami Beach Radio",
+                                         "url":  "https://streaming.radiostreamlive.com/miamibeachradio_devices",
+                                         "src":  "The United States Of America · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "ÎÎ¿Ï\u0085ÏÎ¹ÎºÏ ÎÎ±Î½Î¬Î»Î¹ ÎÎ»Î±ÏÏÏÎ½Î±Ï 107.3",
+                                         "url":  "https://solid2.streamupsolutions.com/proxy/unhrkhgh?mp=/;type=mp3",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Antenna 94",
+                                         "url":  "https://ant1grevena.live24.gr/ant1grevena",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Star 95.3",
+                                         "url":  "https://solid2.streamupsolutions.com/proxy/starfm953?mp=/;type=mp3\u00261666625037762",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Karamela 92.4",
+                                         "url":  "https://netradio.live24.gr/924fm-thess",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Polis 91.1",
+                                         "url":  "https://s6.e-resellers.gr/8062/stream",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "X Radio 91.3",
+                                         "url":  "https://live.sugarweb.gr/913.aac",
+                                         "src":  "Greece · AAC+ 96k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Panic 93.7",
+                                         "url":  "https://eco.onestreaming.com/proxy/club937/stream",
+                                         "src":  "Greece · MP3 96k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  " Nightwave Plaza ",
+                                         "url":  "https://radio.plaza.one/ogg",
+                                         "src":  "The Russian Federation · OGG 96k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Hot 102",
+                                         "url":  "https://server7.servistreaming.com/proxy/hot?mp=%2Fstream%3Ftype%3D.mp3\u0026_=1",
+                                         "src":  "Puerto Rico · MP3 96k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "ÎÎ¡Î¤ 92.3",
+                                         "url":  "https://sh.onweb.gr/8546/stream",
+                                         "src":  "Greece · MP3 96k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "THE PARTY â Denver Internet Radio",
+                                         "url":  "https://servidor36-1.brlogic.com:7182/live",
+                                         "src":  "The United States Of America · MP3 96k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Radio S Pop \u0026 Rock",
+                                         "url":  "https://stream.radios.rs:9028/stream",
+                                         "src":  "Serbia · AAC+ 64k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "C91.3 FM - Macarthur\u0027s Radio Station",
+                                         "url":  "https://ice9.securenetsystems.net/C913",
+                                         "src":  "Australia · AAC+ 64k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Life FM - Bathurst - 100.1 FM (MP3)",
+                                         "url":  "https://stream2.cnmns.net/lifefmbathurst",
+                                         "src":  "Australia · MP3 64k",
+                                         "dur":  ""
+                                     }
+                                 ]
+                   },
+                   {
+                       "key":  "5-器乐·氛围",
+                       "title":  "5-器乐·氛围",
+                       "items":  [
+                                     {
+                                         "name":  "RadyoAura",
+                                         "url":  "https://stream.radiaura.net/station-ea8ab46e-ae01-4b71-ad9a-fef58665b89c",
+                                         "src":  "TÃ¼rkiye · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "SENSUAL LOUNGE RADIO",
+                                         "url":  "https://kathy.torontocast.com:3590/;?type=http\u0026nocache=1739707069",
+                                         "src":  "Canada · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Romona France",
+                                         "url":  "https://stream.flavorjamz.com/;stream.mp3",
+                                         "src":  "The United States Of America · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Time 2 Chill Radio",
+                                         "url":  "https://ec6.yesstreaming.net:3615/stream",
+                                         "src":  "The United Kingdom Of Great Britain And Northern Ireland · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "AÃ§Ä±k KÄ±yÄ± | Open Shore",
+                                         "url":  "https://a2.asurahosting.com:6130/radio.mp3",
+                                         "src":  "TÃ¼rkiye · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "FlavorJamz Radio",
+                                         "url":  "https://stream.flavorjamz.com/stream.mp3",
+                                         "src":  "The United States Of America · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Aria Ambient Radio",
+                                         "url":  "https://malaimare.eu/listen/aria_ambient_radio/radio.mp3",
+                                         "src":  "Romania · MP3 256k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Emigmatic Robot",
+                                         "url":  "https://listen2.myradio24.com/8226",
+                                         "src":  "The Russian Federation · MP3 256k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Ð Ð°Ð´Ð¸Ð¾ ÐÑÑÐµÐ¹ - ÐÐ»Ð°Ð²Ð¸Ñ 256kbps",
+                                         "url":  "https://channels.fonotron.ru:8000/Chan_77_256.mp3",
+                                         "src":  "The Russian Federation · MP3 256k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Francisca Classical Radio",
+                                         "url":  "https://malaimare.eu/listen/aria_classic/radio.mp3",
+                                         "src":  "Romania · MP3 256k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "24/7 Classical",
+                                         "url":  "https://analytics.247classical.com/radio/live.mp3",
+                                         "src":  "The United States Of America · MP3 256k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "KiZaZi Radio",
+                                         "url":  "https://a4.asurahosting.com:8430/radio.mp3",
+                                         "src":  "United Republic Of Tanzania · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Deluxe Radio Bulgaria | HQ",
+                                         "url":  "https://play.radiomaxxfm.com/deluxe-high",
+                                         "src":  "Bulgaria · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Modular-Station",
+                                         "url":  "https://broadcast.modular-station.com/radio/8000/radio.aac",
+                                         "src":  "France · AAC 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Friends of \u0027CSB (Tuner feed of 89.3 FM)",
+                                         "url":  "https://s20.myradiostream.com:18792/listen.mp3",
+                                         "src":  "The United States Of America · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "DREAMER RADIO",
+                                         "url":  "https://cast1.asurahosting.com/proxy/ermis/stream",
+                                         "src":  "Greece · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "FMV FIT Radio Focus",
+                                         "url":  "https://radio.webicdp.com/listen/fmvfitradiofocus/radio.mp3",
+                                         "src":  "Romania · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Knob Bear FM - Ambience",
+                                         "url":  "https://fm.knobbear.com/listen/knobbear.fm/radio.mp3",
+                                         "src":  "Japan · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "t spigot radio",
+                                         "url":  "https://radio.tspigot.net/radio/radio.mp3",
+                                         "src":  "The United States Of America · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "JAG Music Radio",
+                                         "url":  "https://radio.jagmusic.com/listen/romyaj_rom_radio/radio.mp3",
+                                         "src":  "The Philippines · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Radio Raheem",
+                                         "url":  "https://radioraheem.out.airtime.pro/radioraheem_a",
+                                         "src":  "Italy · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "KLCBS New Age",
+                                         "url":  "https://streaming.klcbsofficial.com/listen/newage/klcbs-newage",
+                                         "src":  "Indonesia · AAC 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "KEXP",
+                                         "url":  "https://kexp.streamguys1.com/kexp160.aac?listenerid=f4bcb5c771d830fbdd4195088a946ea6\u0026awparams=companionAds%3Atrue",
+                                         "src":  "The United States Of America · AAC 162k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "OFFradio (320)",
+                                         "url":  "https://s7.yesstreaming.net/stream/8000",
+                                         "src":  "Greece · MP3 160k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Ð Ð°Ð´Ð¸Ð¾ ÐÑ\u0085ÐÐ¾Ð²Ð¾ÑÑÐ¸",
+                                         "url":  "https://radio.themm.ru/live.mp3",
+                                         "src":  "The Russian Federation · MP3 160k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Beethoven Piano Sonatas",
+                                         "url":  "https://mpc1.mediacp.eu/stream/globaltopcharts",
+                                         "src":  "Japan · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "#1 Splash Classical",
+                                         "url":  "https://ais-sa2.cdnstream1.com/2208_128.mp3",
+                                         "src":  "Germany · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Fats Waller Just Jazz",
+                                         "url":  "https://nl4.mystreaming.net/uber/jjrfatswaller/icecast.audio",
+                                         "src":  "The United Arab Emirates · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "- 1 A - Chillout von 1A Radio",
+                                         "url":  "https://1a-chillout.radionetz.de/1a-chillout.mp3",
+                                         "src":  "Germany · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Powerstation Buddha",
+                                         "url":  "https://media2.hostin.cc/psb.mp3",
+                                         "src":  "The Netherlands · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Schooltools Flute",
+                                         "url":  "https://schooltools.stream.laut.fm/schooltools",
+                                         "src":  "Germany · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "The Indie Beat Radio - Audio Interface Channel",
+                                         "url":  "https://azura.theindiebeat.fm/listen/audiointerface/radio.mp3",
+                                         "src":  "The United States Of America · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Pueblo Vista Radio",
+                                         "url":  "https://pueblovista.net/listen/pueblo_vista_fm/standard.mp3",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "united music piano",
+                                         "url":  "https://icy.unitedradio.it/um077.mp3",
+                                         "src":  "Italy · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "JAZU - Japanese Jazz",
+                                         "url":  "https://tunein-live-b.cdnstream1.com/3885_128.mp3?aw_0_1st.skey=1733919523\u0026lat=37.751\u0026lon=-97.822\u0026aw_0_1st.abtest=\u0026aw_0_1st.stationId=s321092\u0026aw_0_1st.premium=false\u0026source=TuneIn\u0026aw_0_req.gdpr=true\u0026aw_0_1st.platform=tunein\u0026aw_0_1st.genre_id=g11\u0026aw_0_1st.class=music\u0026aw_0_1st.ads_partner_alias=ce.Other\u0026aw_0_azn.planguage=en\u0026aw_0_1st.is_ondemand=false\u0026aw_0_1st.topicId=na\u0026aw_0_1st.affiliateIds=a38725%2ca40075\u0026aw_0_1st.bandId=16",
+                                         "src":  "Canada · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Love Radio - Romantic Piano",
+                                         "url":  "https://drive.uber.radio/uber/lrromanticpiano/icecast.audio",
+                                         "src":  "The United Arab Emirates · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "AfriOnde Afrobeat",
+                                         "url":  "https://live.afrionde.fr/afrionde8",
+                                         "src":  "France · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Archaeologists Discover a Miracle | ADAM Radio",
+                                         "url":  "https://radio.archaeologistsdiscoveramiracle.com/stream",
+                                         "src":  "The United States Of America · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Emergent.FM Piano Coding Radio",
+                                         "url":  "https://stream.emergent.fm/piano",
+                                         "src":  "The United States Of America · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "MPR Classical Piano",
+                                         "url":  "https://holiday.stream.publicradio.org/peacefulpiano.mp3",
+                                         "src":  "The United States Of America · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "EarthSong Radio Experimental",
+                                         "url":  "https://cast3.my-control-panel.com:2199/proxy/scesrenduser/stream",
+                                         "src":  "The United States Of America · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Hotmix Piano Bar",
+                                         "url":  "https://streaming.hotmixradio.com/hotmix-piano-bar-en-mp3?provider=radiobrowser",
+                                         "src":  "France · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "[GTA IV] The Journey [GTARadio.net]",
+                                         "url":  "https://audio.gtaradio.net/4/classical_ambient",
+                                         "src":  "The Russian Federation · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "YourClassical Peaceful Piano",
+                                         "url":  "https://peacefulpiano.stream.publicradio.org/peacefulpiano.aac",
+                                         "src":  "The United States Of America · AAC 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Gaia FM (New Zealand)",
+                                         "url":  "https://s2.stationplaylist.com:9000/gaiafm.aac",
+                                         "src":  "New Zealand · AAC+ 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Soundweave Revisited",
+                                         "url":  "https://sndwvr.site/love.mp3",
+                                         "src":  "Austria · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "KVAN 91.7 - Tucson, Arizona",
+                                         "url":  "https://shoutcast.kvan.fm/radio",
+                                         "src":  "The United States Of America · AAC 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Laut.FM Chillharmonie",
+                                         "url":  "https://chillharmonie.stream.laut.fm/chillharmonie",
+                                         "src":  "Germany · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Republic 100.3",
+                                         "url":  "https://netradio.live24.gr/republicthess",
+                                         "src":  "Greece · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "lumiRadio - 24/7 Unofficial Homestuck Radio",
+                                         "url":  "https://audio-edge-kk8xx.blr.d.radiomast.io/abe5f558-c883-47de-91ea-e04a06ed1fd4",
+                                         "src":  "Canada · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "[GTA IV] Self Actualization FM [GTARadio.net]",
+                                         "url":  "https://audio.gtaradio.net/4/meditation",
+                                         "src":  "The Russian Federation · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Wa3 Radio ÙØ¹ - Electronica",
+                                         "url":  "https://stream.wa3.live/wa3.mp3",
+                                         "src":  "Lebanon · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Fats Waller Just Jazz",
+                                         "url":  "https://2.mystreaming.net/uber/jjrfatswaller/icecast.audio",
+                                         "src":  "The United Arab Emirates · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Radio Transdutor - Underground Electronic Music",
+                                         "url":  "https://server28.srvsh.com.br:9138/",
+                                         "src":  "Brazil · AAC+ 104k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "- 0 N - Chillout on Radio",
+                                         "url":  "https://0n-chillout.radionetz.de/0n-chillout.aac",
+                                         "src":  "Germany · AAC+ 64k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "24/7 SciFi Radio",
+                                         "url":  "https://ec6.yesstreaming.net:1465/stream",
+                                         "src":  "The United Kingdom Of Great Britain And Northern Ireland · MP3 64k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "- 1 A - Chillout von 1A Radio",
+                                         "url":  "https://1a-chillout.radionetz.de/1a-chillout.aac",
+                                         "src":  "Germany · AAC+ 64k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "- 0 N - Lounge on Radio",
+                                         "url":  "https://0n-lounge.radionetz.de/0n-lounge.aac",
+                                         "src":  "Germany · AAC+ 64k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Alswin Ambient Music",
+                                         "url":  "https://server7.radio-streams.net/proxy/jwoiiktx/stream",
+                                         "src":  "The Netherlands · AAC 64k",
+                                         "dur":  ""
+                                     }
+                                 ]
+                   },
+                   {
+                       "key":  "9-其他",
+                       "title":  "9-其他",
+                       "items":  [
+                                     {
+                                         "name":  "Radio Fragly",
+                                         "url":  "https://c40.radioboss.fm:8092/stream",
+                                         "src":  "Ukraine · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Dundee Radio Club",
+                                         "url":  "https://dundee-radio-club.radiocult.fm/stream",
+                                         "src":  "The United Kingdom Of Great Britain And Northern Ireland · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Radio Paradise Main Mix 320k AAC",
+                                         "url":  "https://stream.radioparadise.com/ti-main-320",
+                                         "src":  "The United States Of America · AAC 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Ð Ð°Ð´ÑÐ¾ ÐÐ°ÐºÐ¸Ð¿ÑÐ»Ð¾ / Radio Nakypilo",
+                                         "url":  "https://radiostream.nakypilo.ua/full",
+                                         "src":  "Ukraine · MP3 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Radio Paradise World/Etc Mix 320k AAC",
+                                         "url":  "https://stream.radioparadise.com/world-etc-320",
+                                         "src":  "The United States Of America · AAC 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "ROminimal Radio",
+                                         "url":  "https://r4.rominimal.club/listen/rominimal.club/radio2.m4a",
+                                         "src":  "The United Kingdom Of Great Britain And Northern Ireland · AAC 320k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Radio DRUZI",
+                                         "url":  "https://stream.druzi.media/192mp3",
+                                         "src":  "Estonia · MP3 256k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "LOVE RADIO - LOVE.radio",
+                                         "url":  "https://loveradio.streamingmedia.it/espana",
+                                         "src":  "Spain · AAC+ 196k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "LOVE RADIO Only Love Songs 70s80s90s",
+                                         "url":  "https://loveradio.streamingmedia.it/usa",
+                                         "src":  "The United States Of America · AAC+ 195k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Mellow Bangla",
+                                         "url":  "https://radio.mellowbangla.com/stream",
+                                         "src":  "Bangladesh · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "RADIO MAGIA INIMII TALE",
+                                         "url":  "https://a9.asurahosting.com:7030/radio.mp3",
+                                         "src":  "Romania · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Radio Rehab",
+                                         "url":  "https://radiorehab.duckdns.org/radio.mp3",
+                                         "src":  "Ukraine · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Ð£ÐºÑÐ°ÑÐ½ÑÑÐºÑ Ñ\u0085ÑÑÐ¸",
+                                         "url":  "https://radio.dobreff.com/ukraine.mp3",
+                                         "src":  "Ukraine · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "ÐÑÐ¼Ð¾Ñ Ð²ÑÐ´ Ð¨Ð",
+                                         "url":  "https://stream.radio.reorg.dev/listen/humour-ua/radio.mp3",
+                                         "src":  "Canada · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "FMV FIT Radio High Energy",
+                                         "url":  "https://radio.webicdp.com/listen/fmvfitradiohighenergy/radio.mp3",
+                                         "src":  "Romania · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "ã¤ãã·ã­ã©ã¸ã² - Yatsushiro Radio",
+                                         "url":  "https://a13.asurahosting.com/listen/yatsushiro_radio/radio.mp3",
+                                         "src":  "Japan · MP3 192k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "98.4 ë² ë¥´ë ë´ì¤ - VERTHI News Seoul",
+                                         "url":  "https://radio.verthi.me/stream/kr-news.aac",
+                                         "src":  "The Republic Of Korea · AAC 160k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Colombia Salsa Dura",
+                                         "url":  "https://play10.tikast.com/proxy/colsalsadura?mp=/stream",
+                                         "src":  "Colombia · AAC 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "181.FM - Christmas Fun",
+                                         "url":  "https://listen.181fm.com/181-xfun_128k.mp3",
+                                         "src":  "The United States Of America · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "WYML 99.9",
+                                         "url":  "https://seahorse.juststreamwith.us:8000/stream",
+                                         "src":  "The United States Of America · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  " M80 RÃ¡dio â Ballads",
+                                         "url":  "https://stream-icy.bauermedia.pt/m80ballads.aac",
+                                         "src":  "Portugal · AAC 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "ÐÐ½ÑÐ¾ÑÐ¼Ð°ÑÐ¾Ñ FM",
+                                         "url":  "https://main.inf.fm:8101/",
+                                         "src":  "Ukraine · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Rire \u0026 Chansons",
+                                         "url":  "https://streaming.nrjaudio.fm/ou8o8xgk7oiu",
+                                         "src":  "France · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "RÃ¡diÃ³ Comedy",
+                                         "url":  "https://a7.asurahosting.com/listen/radio_comedy/radio.mp3",
+                                         "src":  "Hungary · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "DJ Radio Romania",
+                                         "url":  "https://stream.djradio.ro/radio/8000/stream.mp3",
+                                         "src":  "Romania · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Ð Ð°Ð´ÑÐ¾ ÐÐ²ÑÐ¾ÑÐ°",
+                                         "url":  "https://stream.brandradionetworks.com/avrora",
+                                         "src":  "Ukraine · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "80 Hits Barcelona",
+                                         "url":  "https://80sexitos.stream.laut.fm/80sexitos?t302=2026-11-14_16-05-22\u0026uuid=99b772f6-e878-453b-39dc-8d9a8ef3405a",
+                                         "src":  "Spain · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "CHYK \"Le Loup\" 104.1 Timmins, 92.9 Hearst,  93.7 Kapuskasing, ON",
+                                         "url":  "https://chyk104.radioca.st/stream",
+                                         "src":  "Canada · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "UKIE Radio",
+                                         "url":  "https://cast.ukieradio.com/proxy/ukieradio/stream",
+                                         "src":  "The United States Of America · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Latina 104",
+                                         "url":  "https://radio.dominiserver.com/proxy/latina104?mp=/stream",
+                                         "src":  "The Dominican Republic · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "181.FM - Comedy Club",
+                                         "url":  "https://listen.181fm.com/181-comedy_128k.mp3",
+                                         "src":  "The United States Of America · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  " EL CLUB DE LA PLUMA",
+                                         "url":  "https://streaming01.shockmedia.com.ar:10728/stream",
+                                         "src":  "Argentina · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Boomer Xmas | Stupid Potato",
+                                         "url":  "https://stupidpotato.com/boomer-xmas/live",
+                                         "src":  "The United States Of America · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Virgin Radio Romania",
+                                         "url":  "https://astreaming.edi.ro:8443/VirginRadio_aac",
+                                         "src":  "Romania · AAC 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Boomer Mix: 50s, 60s \u0026 70s TV Nostalgia | Stupid Potato",
+                                         "url":  "https://stupidpotato.com/boomer-mix/live",
+                                         "src":  "The United States Of America · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Radio England - Pumpkin FM",
+                                         "url":  "https://cast2.asurahosting.com/proxy/radioengland/stream",
+                                         "src":  "The United Kingdom Of Great Britain And Northern Ireland · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Sex Sound Radio",
+                                         "url":  "https://sexsoundradio.com:8000/radio.mp3",
+                                         "src":  "The Republic Of Moldova · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "RÃ¡dio Bateu Saudade ",
+                                         "url":  "https://kauankubaski.stream.laut.fm/kauankubaski",
+                                         "src":  "Brazil · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Rire et Chansons Canulars",
+                                         "url":  "https://streaming.nrjaudio.fm/ouwgjmsk6j4d?aw_0_1st.station=Rire-Chansons-CANULARS\u0026origine=mytuner",
+                                         "src":  "France · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "__80 EXITOS",
+                                         "url":  "https://80sexitos.stream.laut.fm/80sexitos",
+                                         "src":  "Spain · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  " # RdMix DJSET 70s 80s 90s",
+                                         "url":  "https://cast1.torontocast.com:4560/stream",
+                                         "src":  "Canada · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Comedy Club R@dio DIANA",
+                                         "url":  "https://westradio.cz/radio/8010/radio.mp3",
+                                         "src":  "Czechia · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Radio alHara",
+                                         "url":  "https://stream.radioalhara.net/ra",
+                                         "src":  "State Of Palestine · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "1000 HITS 80s",
+                                         "url":  "https://c2.auracast.net:8048/stream",
+                                         "src":  "Ukraine · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Radio UA Chicago",
+                                         "url":  "https://eu8.fastcast4u.com/proxy/radiouachicago",
+                                         "src":  "The United States Of America · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "ÐÐ¾Ð¼Ð¼ÐµÑÑÐ°Ð½ÑÑ FM 93.6",
+                                         "url":  "https://kommersant77.hostingradio.ru:8085/kommersant128.mp3",
+                                         "src":  "The Russian Federation · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "La Inolvidable 93.7 FM",
+                                         "url":  "https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6839e24cf4eacd81ada4e6b4",
+                                         "src":  "Peru · AAC 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Schitul SfÃ¢ntul Neagoe VodÄ Basarab, VlÄdeÈti, ArgeÈ",
+                                         "url":  "https://radio.schitulvladestiarges.uk/live",
+                                         "src":  "Romania · OGG 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Antilles MÃ©dia - Kompa Gold",
+                                         "url":  "https://antillesmedia.pro-fhi.net/antillesmediakompa",
+                                         "src":  "Guadeloupe · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Radio Folclor",
+                                         "url":  "https://ssl.omegahost.ro/8092/stream",
+                                         "src":  "Romania · MP3 128k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Radio Gaana",
+                                         "url":  "https://sp14.instainternet.com/8044/stream",
+                                         "src":  "India · AAC+ 96k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Comedy 104 - Radiostorm",
+                                         "url":  "https://ais-sa5.cdnstream1.com/b42761_64mp3",
+                                         "src":  "The United States Of America · MP3 96k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Kiss Fm Ro",
+                                         "url":  "https://live.kissfm.ro/kissfm.aacp",
+                                         "src":  "Romania · AAC 80k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Radio S Sport",
+                                         "url":  "https://stream.radios.rs:9078/stream",
+                                         "src":  "Serbia · AAC+ 64k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Gozadera FM (AlmerÃ­a)",
+                                         "url":  "https://azura.abcorp.es/listen/gozadera-almeria/almeria",
+                                         "src":  "Spain · AAC 64k",
+                                         "dur":  ""
+                                     },
+                                     {
+                                         "name":  "Hayat FM",
+                                         "url":  "https://dc1.serverse.com/proxy/kjxwtpdt/stream",
+                                         "src":  "Jordan · AAC+ 64k",
+                                         "dur":  ""
+                                     }
+                                 ]
+                   }
+               ]
+}
